@@ -48,4 +48,3 @@ test('each audio and video delivery brief has a possible solution', () => {
   assert.deepEqual(model.videoSize(1600, 900, 24, 25, 2),
     { frameBytes: 4_320_000, frames: 50, bytes: 216_000_000, mb: 216 });
 });
-\n

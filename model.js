@@ -92,4 +92,4 @@
     bitTrace, encodeRle, decodeRle, waveform, samples, audioBytes, videoSize };
   if (typeof module !== 'undefined') module.exports = model;
   else window.RescueModel = model;
-}());\n
+}());

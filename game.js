@@ -252,7 +252,8 @@
     draw();
     if (state.done) status(feedback, 'Mission complete. Restart to practice again.', 'good');
   }
-\n
+
+
   function renderBits(mission, index) {
     const signed = mission.encoding === 'Two’s complement';
     const state = attempt('bits', index, () => ({ bits: Array(mission.length).fill('0'), done: false, verified: false, step: 0 }));
@@ -428,7 +429,10 @@
     const relY = amplitude => h - 48 - amplitude * (h - 84);
     ctx.fillStyle = '#0d2238';
     ctx.fillRect(0, 0, w, h);
-    const lastLevel = 2 ** depth - 1;\n    const majorStep = Math.ceil(lastLevel / 15);\n    const gridLevels = Array.from({ length: 1 + Math.floor((lastLevel - 1) / majorStep) }, (_, step) => step * majorStep);\n    gridLevels.push(lastLevel);
+    const lastLevel = 2 ** depth - 1;
+    const majorStep = Math.ceil(lastLevel / 15);
+    const gridLevels = Array.from({ length: 1 + Math.floor((lastLevel - 1) / majorStep) }, (_, step) => step * majorStep);
+    gridLevels.push(lastLevel);
     ctx.lineWidth = 1;
     ctx.strokeStyle = '#355471';
     for (const level of gridLevels) {
@@ -471,7 +475,8 @@
       ctx.strokeRect(x - 6, q - 6, 12, 12);
     }
   }
-\n
+
+
   function renderVideo(mission, index) {
     const state = attempt('video', index, () => ({ resolution: mission.resolution, depth: mission.depth, fps: mission.fps, frame: 0, done: false }));
     const resolutionLabel = n => model.resolutions[n].join(' × ');
@@ -580,4 +585,3 @@
 
   show(location.hash.slice(1));
 })();
-\n\n

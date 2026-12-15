@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play four interactive Cambridge 9618 Chapter 1 revision stations.">
+  <meta name="theme-color" content="#122a43">
+  <title>Data Rescue Lab · Cambridge 9618</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./model.js" defer></script>
+  <script src="./game.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#game">Skip to game</a>
+  <div class="app-shell">
+    <header class="masthead">
+      <div class="wordmark"><span class="radar" aria-hidden="true"></span><h1>Data Rescue Lab</h1></div>
+      <div class="course"><strong>Cambridge 9618</strong><span>Chapter 1</span></div>
+    </header>
+    <nav class="stations" aria-label="Game stations">
+      <button type="button" data-station="bits"><span class="station-icon icon-chip" aria-hidden="true">▦</span>Bit Repair<span class="station-done" aria-hidden="true"></span></button>
+      <button type="button" data-station="audio"><span class="station-icon icon-wave" aria-hidden="true">▥</span>Audio Lab<span class="station-done" aria-hidden="true"></span></button>
+      <button type="button" data-station="video"><span class="station-icon icon-video" aria-hidden="true">▣</span>Video Budget<span class="station-done" aria-hidden="true"></span></button>
+      <button type="button" data-station="pixel"><span class="station-icon icon-grid" aria-hidden="true">⊞</span>Pixel Scanner<span class="station-done" aria-hidden="true"></span></button>
+    </nav>
+    <main id="game" tabindex="-1"></main>
+    <footer class="page-footer"><span>AlgoCore Education</span><span id="overall">Progress saves in this browser</span></footer>
+  </div>
+  <noscript>This game needs JavaScript to run. Enable it in your browser and reload.</noscript>
+</body>
+</html>\n
